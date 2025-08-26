@@ -1,0 +1,58 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.zip
+.mvn/wrapper/maven-wrapper.js
+
+# Logs
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build system
+/build/
+.gradle/
+.classpath
+.project
+.settings/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Environment
+.env
+*.local
+*.secret
+
+# H2 database (if persisted locally)
+*.mv.db
+*.h2.db
+
+# Test reports
+/test-output/
+surefire-reports/
+jacoco.exec
+
+# Swagger/OpenAPI generated files (if any)
+/swagger-ui/
+openapi.yaml
+
+# VS Code (if used)
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
