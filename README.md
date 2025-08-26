@@ -43,9 +43,9 @@ All /tasks requests use Basic Auth with the following credentials:
 
 mvn spring-boot:run
 
-## 📦 To run the application
+## 📦 Swagger UI
 
-mvn spring-boot:run
+(http://localhost:8080/swagger-ui/index.html#/)
 
 ---
 
